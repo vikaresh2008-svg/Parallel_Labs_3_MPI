@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+matMulMPI/
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.lib
+
+# Матрицы
+matrix_A_*.txt
+matrix_B_*.txt
+matrix_C_*.txt
