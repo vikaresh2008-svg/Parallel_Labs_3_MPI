@@ -1,0 +1,2 @@
+MPI Calc time (N=2000, procs=8): 1.1116 sec
+Performance: 14.3930 GFLOPS
